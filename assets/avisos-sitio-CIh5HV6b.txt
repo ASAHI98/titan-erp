@@ -1,6 +1,6 @@
 AVISOS DE TERCEROS
 
-El sitio de TITAN lleva dentro piezas hechas por otros. Aquí están sus nombres, su licencia y el texto
+El sitio de Titan Systems lleva dentro piezas hechas por otros. Aquí están sus nombres, su licencia y el texto
 completo de cada una. Estas licencias cubren solo esas piezas.
 
   react 19.3.1: MIT. https://www.npmjs.com/package/react/v/19.3.1
